@@ -9,7 +9,7 @@
 
 **Commit policy as code for teams and AI agents.**
 
-Catch bad commits before they merge — one config file, from your commit hook to every pull request.
+Catch bad commits, human or AI — one config file, from your commit hook to every pull request.
 
 [![PyPI](https://img.shields.io/pypi/v/commit-check?labelColor=0b1620&logo=pypi&logoColor=white&color=2c9ccd)](https://pypi.org/project/commit-check/)
 [![Downloads](https://img.shields.io/pepy/dt/commit-check?labelColor=0b1620&color=2c9ccd)](https://pepy.tech/projects/commit-check)
