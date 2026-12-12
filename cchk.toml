@@ -1,0 +1,23 @@
+# Learn more: https://commit-check.com
+#
+# Shared policy for every repository in the commit-check organization.
+# A repository builds on it with one line at the top of its own cchk.toml:
+#
+#   inherit_from = "github:commit-check/.github:cchk.toml"
+#
+# The repository's own settings win, key by key. Anything not set here is
+# commit-check's default, so lists such as the allowed types stay current.
+
+[commit]
+# https://www.conventionalcommits.org
+conventional_commits = true
+subject_imperative = true
+subject_max_length = 100
+allow_empty_commits = false
+allow_wip_commits = false
+ignore_authors = ["dependabot[bot]", "copilot[bot]", "pre-commit-ci[bot]", "coderabbitai[bot]"]
+
+[branch]
+# https://conventionalbranch.org
+conventional_branch = true
+ignore_authors = ["dependabot[bot]", "copilot[bot]", "pre-commit-ci[bot]", "shenxianpeng"]
