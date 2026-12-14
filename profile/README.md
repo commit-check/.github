@@ -97,6 +97,9 @@ Every rule and option is at **[commit-check.com](https://commit-check.com)**.
 | [**commit-check**](https://github.com/commit-check/commit-check) | Python CLI & pre-commit hook | Local checks, CI pipelines, scripting |
 | [**commit-check-action**](https://github.com/commit-check/commit-check-action) | GitHub Action | PR & push validation, job summaries, PR comments |
 | [**commit-check-mcp**](https://github.com/commit-check/commit-check-mcp) | Model Context Protocol server | Letting AI agents validate against your rules |
+| [**GitLab CI/CD component**](https://gitlab.com/explore/catalog/commit-check/commit-check) | GitLab CI/CD Catalog component | Checking every merge request in GitLab CI |
+| [**Bitbucket pipe**](https://bitbucket.org/commit-check/commit-check) | Bitbucket Pipelines pipe | Checking every pull request in a Pipelines step |
+| [**commit-check-bitbucket**](https://github.com/commit-check/commit-check-bitbucket) | Bitbucket Cloud merge check | Workspace-wide checks with no pipeline, run on Atlassian |
 
 ## What it does not do
 
