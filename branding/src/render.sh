@@ -41,6 +41,10 @@ done
 shot "banner.html?theme=light" 1000 320 2 "$out/banner-light.png"
 shot "banner.html?theme=dark" 1000 320 2 "$out/banner-dark.png"
 
+# The profile's adopter row at 2x.
+shot "adopters.html?theme=light" 760 170 2 "$out/adopters-light.png"
+shot "adopters.html?theme=dark" 760 170 2 "$out/adopters-dark.png"
+
 # Social previews: the org-wide card, then one per repository.
 shot "social.html" 1280 640 1 "$out/social-preview.png"
 for repo in commit-check commit-check-action commit-check-app commit-check-mcp; do

@@ -1,0 +1,27 @@
+<!doctype html>
+<!-- The profile's adopter row, 760x170 CSS px, rendered at 2x. adopters.html?theme=light|dark.
+     The same names, in the same order, as the "In the CI of" row on commit-check.com. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="brand.css">
+<style>
+  body { width: 760px; height: 170px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; }
+  .label { font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #7d8d99; }
+  .names { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 32px; max-width: 700px; }
+  .names span { font-family: var(--display); font-size: 26px; font-weight: 700; letter-spacing: -0.02em; color: #4a5a67; white-space: nowrap; }
+  .dark .label { color: #6f8291; }
+  .dark .names span { color: #a9b8c3; }
+</style>
+</head>
+<body>
+<div class="label">In the CI of</div>
+<div class="names">
+  <span>Apache</span><span>FreeBSD</span><span>JUnit</span><span>Cucumber</span><span>Texas Instruments</span>
+  <span>Mila</span><span>Istio Ecosystem</span><span>OpenDriveLab</span><span>Open Visual Cloud</span>
+</div>
+<script>
+  if (location.search.indexOf("theme=dark") >= 0) document.body.classList.add("dark");
+</script>
+</body>
+</html>
