@@ -1,6 +1,7 @@
 <!doctype html>
 <!-- The profile's adopter row, 760x170 CSS px, rendered at 2x. adopters.html?theme=light|dark.
-     The same names, in the same order, as the "In the CI of" row on commit-check.com. -->
+     The same names, in the same order, as the "In the CI of" row on commit-check.com.
+     Avatars load from github.com at render time, like the fonts. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -10,6 +11,8 @@
   .label { font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #7d8d99; }
   .names { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 32px; max-width: 700px; }
   .names span { font-family: var(--display); font-size: 26px; font-weight: 700; letter-spacing: -0.02em; color: #4a5a67; white-space: nowrap; }
+  .names span { display: inline-flex; align-items: center; gap: 10px; }
+  .names img { width: 28px; height: 28px; border-radius: 7px; background: #ffffff; object-fit: contain; }
   .dark .label { color: #6f8291; }
   .dark .names span { color: #a9b8c3; }
 </style>
@@ -17,8 +20,8 @@
 <body>
 <div class="label">In the CI of</div>
 <div class="names">
-  <span>Apache</span><span>FreeBSD</span><span>JUnit</span><span>Cucumber</span><span>Texas Instruments</span>
-  <span>Mila</span><span>Istio Ecosystem</span><span>OpenDriveLab</span><span>Open Visual Cloud</span>
+  <span><img src="https://github.com/apache.png?size=80" alt="">Apache</span><span><img src="https://github.com/freebsd.png?size=80" alt="">FreeBSD</span><span><img src="https://github.com/junit-team.png?size=80" alt="">JUnit</span><span><img src="https://github.com/cucumber.png?size=80" alt="">Cucumber</span><span><img src="https://github.com/TexasInstruments.png?size=80" alt="">Texas Instruments</span>
+  <span><img src="https://github.com/mila-iqia.png?size=80" alt="">Mila</span><span><img src="https://github.com/istio-ecosystem.png?size=80" alt="">Istio Ecosystem</span><span><img src="https://github.com/OpenDriveLab.png?size=80" alt="">OpenDriveLab</span><span><img src="https://github.com/OpenVisualCloud.png?size=80" alt="">Open Visual Cloud</span>
 </div>
 <script>
   if (location.search.indexOf("theme=dark") >= 0) document.body.classList.add("dark");
