@@ -13,7 +13,7 @@ body:
     id: version
     attributes:
       label: Version
-      description: The version of the CLI, Action or MCP server you ran.
+      description: The version of the CLI, Action, MCP server, GitLab component or Bitbucket pipe you ran.
       placeholder: commit-check 2.19.0, commit-check-action v2.18.0, ...
     validations:
       required: false
