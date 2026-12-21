@@ -15,9 +15,9 @@ subject_imperative = true
 subject_max_length = 100
 allow_empty_commits = false
 allow_wip_commits = false
-ignore_authors = ["dependabot[bot]", "copilot[bot]", "pre-commit-ci[bot]", "coderabbitai[bot]"]
+ignore_authors = ["dependabot[bot]", "Copilot", "copilot-swe-agent[bot]", "pre-commit-ci[bot]", "coderabbitai[bot]"]
 
 [branch]
 # https://conventionalbranch.org
 conventional_branch = true
-ignore_authors = ["dependabot[bot]", "copilot[bot]", "pre-commit-ci[bot]", "shenxianpeng"]
+ignore_authors = ["dependabot[bot]", "Copilot", "copilot-swe-agent[bot]", "pre-commit-ci[bot]", "shenxianpeng"]
