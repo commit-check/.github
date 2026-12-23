@@ -8,11 +8,12 @@ README badge and the social previews, so they read as one project.
 | Token | Value | Use |
 | --- | --- | --- |
 | Ink | `#0b1620` | Dark grounds, the mark's tile, text on light |
-| Signal Blue | `#2c9ccd` | The mark, accents, buttons (with Ink text). The same blue the badge has always used |
+| Signal Blue | `#2c9ccd` | The mark, accents and active borders. Not a button fill, and not small text on white (3.1:1). The same blue the badge has always used |
 | Paper | `#f4f6f7` | Light grounds |
-| Display face | Bricolage Grotesque 700–800 | The wordmark and headings |
-| Text face | Instrument Sans | Everything else |
+| Wordmark face | Bricolage Grotesque 700 | The wordmark only |
+| Text face | Instrument Sans | Headings (600, set tight) and all other text |
 | Code face | JetBrains Mono, ligatures off | Commands, rule IDs, output |
+| Primary button | Ink with white text; on Ink, `#f1f5f7` with Ink text | One per view |
 
 | File | Use it for |
 | --- | --- |
@@ -26,6 +27,8 @@ README badge and the social previews, so they read as one project.
 | `badge-logo.svg` | The logo inside the README badge (below). |
 | `status/<state>.png` / `.svg` | The mark in a status colour, for the heading of a report: `passed`, `failed`, `warned`, `skipped`. Shown at 24 px. |
 | `status/line-<state>.png` / `.svg` | The same four without the tile, for one line of a report. Shown at 16 px. |
+
+Leave clear space around the lockup of at least a quarter of the tile's height.
 
 The status marks keep the Ink tile and the commit on its history line; only
 the verdict changes: a green tick, a red cross, an amber exclamation mark, a
