@@ -20,7 +20,7 @@ README badge and the social previews, so they read as one project.
 | `avatar.png` | The org avatar, 1024×1024. Full-bleed Ink, because GitHub crops avatars itself. |
 | `logo-mark.png` / `.svg` | The mark on its tile. |
 | `logo.png` / `logo-dark.png` | The lockup for light / dark backgrounds, trimmed. |
-| `banner-light.png` / `banner-dark.png` | READMEs. Pair them in a `<picture>`. Lockup on the left, a passing check run on the right, rendered at 2× (2000×640). |
+| `banner-light.png` / `banner-dark.png` | READMEs. Pair them in a `<picture>`. Lockup on the left, a commit with a Claude co-author being rejected on the right, rendered at 2× (2000×640). |
 | `social-preview.png` | The org-wide GitHub social preview (1280×640). |
 | `social-preview-<repo>.png` | One per repository, with that repository's address and a panel showing what it does. |
 | `favicon.svg` / `.png` | The small-size cut: at 16–32 px only the thickened tick remains. |
